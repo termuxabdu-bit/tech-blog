@@ -1,2 +1,160 @@
-<h1>التدوينة الأولى: مفهوم Git</h1>
-<p>Git هو نظام موزع لإدارة النسخ يتتبع تغييرات الملفات ويسهل العمل الجماعي.</p>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>التدوينة الأولى: مفهوم Git | المدونة التقنية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </span>
+        <span>المدونة التقنية</span>
+        <span class="brand-tag">tech-blog</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="post1.html" class="active">مفهوم Git</a></li>
+          <li><a href="post2.html">الحوسبة السحابية</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" title="تغيير المظهر">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="article-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">الرئيسية</a>
+          <span>/</span>
+          <span>التدوينة الأولى</span>
+        </div>
+        <h1>التدوينة الأولى: مفهوم Git</h1>
+        <p class="article-lead">Git هو نظام موزع لإدارة النسخ يتتبع تغييرات الملفات ويسهل العمل الجماعي.</p>
+        <div class="article-meta-bar">
+          <span>🏷️ التصنيف: إدارة الإصدارات</span>
+          <span>⏱️ مدة القراءة: 3 دقائق</span>
+          <span>📅 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-layout">
+      <article class="article-card">
+        <h2>لماذا نحتاج إلى Git؟</h2>
+        <p>أثناء تطوير المشاريع البرمجية، يمر الكود بعشرات التعديلات اليومية من قِبل مطور واحد أو فريق كامل. يوفر <strong>Git</strong> سجلاً زمنياً دقيقاً لكل تعديل، مما يسمح بمعرفة من عدّل ماذا ومتى، والعودة إلى أي نسخة مستقرة سابقة بضغطة أمر واحدة.</p>
+
+        <div class="highlight-box">
+          <strong>فكرة جوهرية:</strong> لأن Git نظام <strong>موزّع (Distributed)</strong>، يمتلك كل مطور نسخة كاملة من المستودع وتاريخه على جهازه المحلي، مما يعني إمكانية العمل والحفظ وإنشاء الفروع حتى دون اتصال بالإنترنت.
+        </div>
+
+        <h2>مناطق العمل الثلاث في Git</h2>
+        <div class="info-grid">
+          <div class="info-item">
+            <h3>1. مجلد العمل (Working Directory)</h3>
+            <p>المكان الذي تنشئ وتعدّل فيه ملفات مشروعك الفعلية على جهازك.</p>
+          </div>
+          <div class="info-item">
+            <h3>2. منطقة التجهيز (Staging Area)</h3>
+            <p>منطقة انتقالية تجهّز فيها الملفات المختارة للحفظ القادم عبر الأمر <code>git add</code>.</p>
+          </div>
+          <div class="info-item">
+            <h3>3. المستودع المحلي (Repository)</h3>
+            <p>قاعدة البيانات داخل مجلد <code>.git</code> التي تحفظ اللقطات الدائمة عبر الأمر <code>git commit</code>.</p>
+          </div>
+        </div>
+
+        <h2>أبرز مزايا استخدام Git</h2>
+        <ul class="styled-list">
+          <li><strong>الفروع والدمج السريع:</strong> تطوير كل ميزة في فرع مستقل ثم دمجها بأمان في الفرع الرئيسي <code>main</code>.</li>
+          <li><strong>الأمان واستعادة الملفات:</strong> إمكانية استعادة أي ملف محذوف بالخطأ أو التراجع عن تعديل غير مرغوب فيه.</li>
+          <li><strong>تسهيل العمل الجماعي:</strong> مزامنة التعديلات بين أعضاء الفريق بسهولة عبر المستودعات البعيدة مثل GitHub.</li>
+        </ul>
+
+        <h2>أوامر Git الأساسية</h2>
+        <div class="code-block">
+          <div class="code-header">
+            <span>Git Bash</span>
+            <button class="copy-btn" type="button">نسخ الأوامر</button>
+          </div>
+          <pre><span class="code-comment"># تهيئة مستودع جديد وعرض الحالة</span>
+<span class="code-cmd">git init</span>
+<span class="code-cmd">git status</span>
+
+<span class="code-comment"># تجهيز الملفات وحفظ الإصدار</span>
+<span class="code-cmd">git add .</span>
+<span class="code-cmd">git commit -m "blog start"</span>
+
+<span class="code-comment"># إنشاء فرع جديد والانتقال إليه ثم دمجه</span>
+<span class="code-cmd">git switch -c post-git</span>
+<span class="code-cmd">git switch main &amp;&amp; git merge post-git</span></pre>
+        </div>
+      </article>
+
+      <div class="article-nav">
+        <a href="index.html" class="article-nav-link">
+          <span>&rarr; العودة إلى</span>
+          <strong>الصفحة الرئيسية للمدونة</strong>
+        </a>
+        <a href="post2.html" class="article-nav-link">
+          <span>التدوينة التالية &larr;</span>
+          <strong>التدوينة الثانية: الحوسبة السحابية</strong>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>جميع الحقوق محفوظة - tech-blog 2026</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="post1.html">التدوينة الأولى</a>
+        <a href="post2.html">التدوينة الثانية</a>
+        <a href="https://github.com/termuxabdu-bit/tech-blog" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const saved = localStorage.getItem('tech-blog-theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+      const btn = document.getElementById('themeToggle');
+      if (btn) {
+        const updateIcon = () => {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          btn.setAttribute('aria-label', isDark ? 'التبديل للوضع الفاتح' : 'التبديل للوضع الداكن');
+          btn.textContent = isDark ? '☀️' : '🌙';
+        };
+        updateIcon();
+        btn.addEventListener('click', () => {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          const next = isDark ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('tech-blog-theme', next);
+          updateIcon();
+        });
+      }
+      document.querySelectorAll('.copy-btn').forEach(copyBtn => {
+        copyBtn.addEventListener('click', () => {
+          const pre = copyBtn.closest('.code-block').querySelector('pre');
+          navigator.clipboard.writeText(pre.innerText).then(() => {
+            const old = copyBtn.textContent;
+            copyBtn.textContent = 'تم النسخ ✓';
+            setTimeout(() => copyBtn.textContent = old, 1800);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

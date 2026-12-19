@@ -1,5 +1,212 @@
-<h1>المدونة التقنية</h1>
-<p>مرحبًا بكم في مدونتنا التقنية المتخصصة في الحوسبة السحابية وإدارة الإصدارات</p>
-<p>خدمات GitHub تشمل استضافة المستودعات، التعاون، طلبات السحب، والأتمتة.</p>
-<footer>جميع الحقوق محفوظة - tech-blog 2026</footer>
-<!-- updated from github -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المدونة التقنية | الحوسبة السحابية وإدارة الإصدارات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </span>
+        <span>المدونة التقنية</span>
+        <span class="brand-tag">tech-blog</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="post1.html">مفهوم Git</a></li>
+          <li><a href="post2.html">الحوسبة السحابية</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" title="تغيير المظهر">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">⚡ مقرر الحوسبة السحابية &bull; Git &amp; GitHub</span>
+        <h1>المدونة التقنية</h1>
+        <p>مرحبًا بكم في مدونتنا التقنية المتخصصة في الحوسبة السحابية وإدارة الإصدارات؛ حيث نبسّط المفاهيم العملية لبناء البرمجيات والتعاون الجماعي بكفاءة.</p>
+        <div class="hero-actions">
+          <a href="#posts" class="btn btn-primary">استكشف التدوينات</a>
+          <a href="#github-services" class="btn btn-outline">خدمات GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Articles Section -->
+    <section id="posts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">أحدث المقالات</span>
+            <h2 class="section-title">التدوينات التقنية</h2>
+            <p class="section-desc">مقالات مركّزة تشرح أساسيات إدارة النسخ باستخدام Git ومفاهيم الحوسبة السحابية الحديثة.</p>
+          </div>
+        </div>
+
+        <div class="posts-grid">
+          <!-- Post 1 Card -->
+          <article class="post-card">
+            <div class="post-banner git-theme">
+              <span class="post-badge">إدارة الإصدارات</span>
+              <svg class="post-banner-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                <line x1="6" y1="9" x2="6" y2="21"></line>
+              </svg>
+            </div>
+            <div class="post-body">
+              <div class="post-meta">
+                <span>📅 2026</span>
+                <span>⏱️ 3 دقائق للقراءة</span>
+              </div>
+              <h3>التدوينة الأولى: مفهوم Git</h3>
+              <p>Git هو نظام موزع لإدارة النسخ يتتبع تغييرات الملفات ويسهل العمل الجماعي، مع إمكانية إنشاء الفروع والعودة لأي إصدار سابق بأمان.</p>
+              <a href="post1.html" class="read-more">اقرأ التدوينة كاملة &larr;</a>
+            </div>
+          </article>
+
+          <!-- Post 2 Card -->
+          <article class="post-card">
+            <div class="post-banner cloud-theme">
+              <span class="post-badge">الحوسبة السحابية</span>
+              <svg class="post-banner-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+              </svg>
+            </div>
+            <div class="post-body">
+              <div class="post-meta">
+                <span>📅 2026</span>
+                <span>⏱️ 3 دقائق للقراءة</span>
+              </div>
+              <h3>التدوينة الثانية: الحوسبة السحابية</h3>
+              <p>الحوسبة السحابية توفر موارد الحوسبة والتخزين عبر الإنترنت عند الطلب، مما يمنح الفرق مرونة عالية وتقليلاً للتكاليف التشغيلية.</p>
+              <a href="post2.html" class="read-more">اقرأ التدوينة كاملة &larr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Services Section -->
+    <section id="github-services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">منظومة العمل الجماعي</span>
+            <h2 class="section-title">خدمات GitHub</h2>
+            <p class="section-desc">خدمات GitHub تشمل استضافة المستودعات، التعاون، طلبات السحب، والأتمتة.</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <h3>استضافة المستودعات</h3>
+            <p>تخزين سحابي آمن للكود البرمجي مع تتبع كامل لتاريخ الحفظات والإصدارات والوصول من أي جهاز.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>التعاون الجماعي</h3>
+            <p>إضافة المتعاونين (Collaborators) وإدارة الصلاحيات والمهام ليعمل فريق التطوير بتناغم دون تعارض.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                <line x1="6" y1="9" x2="6" y2="21"></line>
+              </svg>
+            </div>
+            <h3>طلبات السحب (Pull Requests)</h3>
+            <p>مراجعة الكود ومناقشة التعديلات بين أعضاء الفريق قبل دمج الفروع في الفرع الرئيسي main.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>الأتمتة (Automation)</h3>
+            <p>تشغيل الاختبارات والبناء والنشر التلقائي عبر GitHub Actions فور رفع أي تحديث جديد للمستودع.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>جميع الحقوق محفوظة - tech-blog 2026</p>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="post1.html">التدوينة الأولى</a>
+        <a href="post2.html">التدوينة الثانية</a>
+        <a href="https://github.com/termuxabdu-bit/tech-blog" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <!-- updated from github -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('tech-blog-theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+      const btn = document.getElementById('themeToggle');
+      if (btn) {
+        const updateIcon = () => {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          btn.setAttribute('aria-label', isDark ? 'التبديل للوضع الفاتح' : 'التبديل للوضع الداكن');
+          btn.textContent = isDark ? '☀️' : '🌙';
+        };
+        updateIcon();
+        btn.addEventListener('click', () => {
+          const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          const next = isDark ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('tech-blog-theme', next);
+          updateIcon();
+        });
+      }
+      document.querySelectorAll('.copy-btn').forEach(copyBtn => {
+        copyBtn.addEventListener('click', () => {
+          const pre = copyBtn.closest('.code-block').querySelector('pre');
+          navigator.clipboard.writeText(pre.innerText).then(() => {
+            const old = copyBtn.textContent;
+            copyBtn.textContent = 'تم النسخ ✓';
+            setTimeout(() => copyBtn.textContent = old, 1800);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
